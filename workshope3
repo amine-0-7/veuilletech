@@ -1,0 +1,36 @@
+Across the sources I found, the same gaps keep coming up.
+
+Main research gaps
+
+Lack of prospective, clinical-validity evidence. AI-ECG models look promising for predicting HF, but their effectiveness remains uncertain because of a high risk of bias and a lack of clinical validity studies.
+Heterogeneity and limited generalizability. One meta-analysis of AI-ECG for HFpEF and diastolic dysfunction found high and unexplained heterogeneity across studies, which limits generalizability. It calls for large prospective validation studies across diverse populations.
+No independent, multi-system validation. Many models are developed on retrospective single-centre data. An ESC 2026 abstract review says validation across independent healthcare systems and more diverse populations is essential.
+Unclear role in the diagnostic pathway. AI-ECG should be regarded as complementary to echocardiography and established HFpEF pathways, not as a standalone diagnostic test.
+Implementation, regulation and data governance. The gaps here include labeling, retraining as populations change, and equity (see source 1).
+Three sources
+
+Official (scientific statement from a professional body): American Heart Association, scientific statement on AI to improve cardiovascular outcomes, Circulation (2024). I could only access it through the Healio coverage below, so check the original statement before citing it. A co-author noted that a major challenge is the lack of rigorous prospective evaluation. The statement also covers validation in large, diverse datasets, regulatory labeling and data security. It advises that the acquisition environment of ECGs used to train AI should match real clinical environments.
+[Healio summary](https://cm.healio.com/news/cardiology/20241105/ai-in-cardiology-a-call-for-robust-validation-regulatory-labeling-and-security-of-data)
+
+Scientific article: Artificial intelligence in electrocardiogram-based prediction of heart failure: a systematic review and meta-analysis. Front Cardiovasc Med. 2026;12. doi: 10.3389/fcvm.2025.1659298
+[Full text](https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2025.1659298/full)
+A related narrative review (Chepkunov et al., J Med Artif Intell 2026, from my previous answer) also states its aim as identifying sources of bias that may limit clinical translation and highlighting key research gaps.
+
+Newsletter/professional news source: EMJ Reviews (European Medical Journal), AI-Enabled ECG Detection of Diastolic Dysfunction: A Screening Approach for Early HFpEF, EMJ Cardiol. 14[1]:49-50. It summarises a study presented at ESC Congress 2026 and notes substantial heterogeneity among existing AI-ECG studies and the need for further validation before routine clinical implementation.
+[EMJ Reviews](https://www.emjreviews.com/?p=535762)
+
+I could not retrieve a primary guideline document that addresses AI-ECG for HF specifically. Source 1 is an AHA statement on AI in cardiology generally, and I only saw it through a news summary. If you need a stricter "official" source, I can look for the AHA statement itself or the 2026 ESC heart failure guidelines.
+
+Sources:
+
+[Healio: AI in cardiology, validation, regulatory labeling and data security](https://cm.healio.com/news/cardiology/20241105/ai-in-cardiology-a-call-for-robust-validation-regulatory-labeling-and-security-of-data)
+
+[Healio: AI stands to change cardiology practice](https://cm.healio.com/news/cardiology/20241101/ai-stands-to-change-cardiology-practice-but-guidance-evidence-of-benefit-are-needed)
+
+[Frontiers in Cardiovascular Medicine systematic review](https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2025.1659298/full)
+
+[Exploration of Cardiology 2026 meta-analysis](https://www.explorationpub.com//uploads/Article/A101293/101293.pdf)
+
+[EMJ Reviews](https://www.emjreviews.com/?p=535762)
+
+[J Med Artif Intell narrative review](https://jmai.amegroups.org/article/view/11269/html)
